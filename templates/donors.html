@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block content %}<h2>Register a Demo Donor</h2>
+<form method="post"><input name="name" placeholder="Demo name" required><select name="blood_group">{% for g in ["A+","A-","B+","B-","AB+","AB-","O+","O-"] %}<option>{{g}}</option>{% endfor %}</select><input name="city" placeholder="City" required><button>Add donor</button></form>
+<h3>Donor records</h3><ul>{% for d in donors %}<li>{{d.name}} — {{d.blood_group}} — {{d.city}}</li>{% endfor %}</ul>{% endblock %}

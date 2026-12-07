@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block content %}<h2>Dashboard</h2>
+<div class="cards"><div class="card"><h3>Donor records</h3><p>{{ donors|length }}</p></div><div class="card"><h3>Blood requests</h3><p>{{ requests|length }}</p></div></div>
+<p>Use the navigation links to add sample records, view matching, and test the route demo.</p>{% endblock %}
